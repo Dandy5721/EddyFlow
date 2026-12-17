@@ -1,0 +1,6 @@
+jax>=0.4.30
+optax>=0.2.0
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+nibabel>=5.0
